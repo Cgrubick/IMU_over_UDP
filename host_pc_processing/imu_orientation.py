@@ -1,3 +1,6 @@
+#DISCLAIMER: This python script is AI generated, the purpose of this project was focused on writing RTL and not python
+
+
 #!/usr/bin/env python3
 """Live 3D orientation viewer for the FPGA IMU stream.
 
