@@ -277,21 +277,6 @@ begin
 	eth_header 		<= udp_checksum & udp_length & udp_port_dest & udp_port_src
 						& ip_destination & ip_source & ip_header_checksum & protocol & ttl
 						& flags_frag & identification & total_length & dscp_ecn & version_ihl
-						& eth_type_length & mac_source & mac_destination;
-
-
-	-- DEBUG ONLY
-
-	  state_dbg <= x"49" when current_state = IDLE_S   	    else  -- 'I'
-                   x"50" when current_state = PREAMBLE_S 	else  -- 'P'
-                   x"53" when current_state = SFD_S      	else  -- 'S'
-                   x"48" when current_state = HEADER_S   	else  -- 'H'
-                   x"44" when current_state = DATA_S     	else  -- 'D'
-                   x"46" when current_state = FCS_S      	else  -- 'F'
-                   x"57";                                	      -- 'W' WAIT_S
-
-
-
-				   
+						& eth_type_length & mac_source & mac_destination;				   
 
 end rtl;

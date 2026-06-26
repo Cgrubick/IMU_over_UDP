@@ -195,12 +195,5 @@ begin
     LED17_R <= ETH_RXERR;
     LED17_B <= '0';
 
-    -- debugging SPI on IMU to see it from scope
-    ACL_MISO_stub  <= ACL_MISO;
-    ACL_MOSI_stub  <= ACL_MOSI;
-    ACL_SCLK_stub  <= ACL_SCLK;
-    ACL_CSN_stub   <= ACL_CSN;
-    ACL_INT_0_stub <= ACL_INT(0);
-    
 
 end architecture;
